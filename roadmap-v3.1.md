@@ -29,4 +29,4 @@ The number of milestones before the completion of Golo 3.1.0 is yet to be determ
 
 ### 3.1.0-incubation-M2 (2016/03/10)
 
-* Property-style methods support based on _JavaBeans_ conventions.
+* Property-style methods support.
