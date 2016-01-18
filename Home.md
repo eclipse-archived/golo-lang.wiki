@@ -2,8 +2,8 @@ This is the wiki entry point for the [Eclipse Golo Technology project](https://p
 
 ## Roadmaps
 
-* [Roadmap for version 3.1](roadmaps/v3.1)
-* [Roadmap for version 3.0](roadmaps/v3.0)
+* [Roadmap for version 3.1](roadmap-v3.1)
+* [Roadmap for version 3.0](roadmap-v3.0)
 
 ## Git conventions
 
