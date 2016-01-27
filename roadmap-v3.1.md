@@ -30,3 +30,4 @@ The number of milestones before the completion of Golo 3.1.0 is yet to be determ
 ### 3.1.0-incubation-M2 (2016/03/10)
 
 * Property-style methods support.
+* The Golo documentation now embeds _highlight.js_ to properly color Golo code snippets.
