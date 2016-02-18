@@ -1,6 +1,6 @@
 ## Overview
 
-The release of Golo 3.1.0 is planned for April 4th 2016.
+The release of Golo 3.1.0 is planned for March 21st 2016.
 
 ## Milestones
 
