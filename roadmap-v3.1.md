@@ -27,7 +27,7 @@ The number of milestones before the completion of Golo 3.1.0 is yet to be determ
 * Implicit modules are now imported after the explicit ones.
 * The compiler intermediate representation API has been refactored.
 
-### 3.1.0-M2 (2016/03/10)
+### 3.1.0-M2 (2016/03/02)
 
 We remove the `-incubation` tag in the version number. Only the distribution archive file name will exhibit the `-incubation` tag.
 
