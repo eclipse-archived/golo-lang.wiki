@@ -33,3 +33,6 @@ We remove the `-incubation` tag in the version number. Only the distribution arc
 
 * Property-style methods support.
 * The Golo documentation now embeds _highlight.js_ to properly color Golo code snippets.
+* The `golo compile` command can now directly output to a JAR archive.
+* The `Predefined.fun` function has been improved for variable-arity resolutions as well as supporting resolution from current imports.
+* Misc. bugs have been resolved.
