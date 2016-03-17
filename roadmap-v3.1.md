@@ -1,6 +1,8 @@
 ## Overview
 
-The release of Golo 3.1.0 is planned for March 21st 2016.
+The release of Eclipse Golo 3.1.0 is planned for March 21st 2016.
+
+This release marks the exit of the Eclipse incubator, and Golo is now a _mature_ Eclipse Technology Project.
 
 ## Milestones
 
@@ -37,4 +39,5 @@ We remove the `-incubation` tag in the version number. Only the distribution arc
 * The `Predefined.fun` function has been improved for variable-arity resolutions as well as supporting resolution from current imports.
 * The new `gololang.Functions` module provides functions, higher order functions and decorators to support well-known idioms of functional programming.
 * New syntax to specify arity in function literals.
+* Docker image fixes.
 * Misc. bugs have been resolved.
