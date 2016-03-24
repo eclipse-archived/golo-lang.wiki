@@ -3,9 +3,8 @@
 ## Milestones
 
 We adopt a 6 weeks fixed schedule between milestones.
-The planning of milestones is organic.
 
-The number of milestones before the completion of Golo 3.2.0 is yet to be determined.
+We expect 2 milestones before preparing the release of Golo 3.2.0.
 
 ### Golo 3.2.0-M1 (2016/05/02)
 
