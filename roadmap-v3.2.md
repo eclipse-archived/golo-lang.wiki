@@ -8,7 +8,12 @@ We expect 2 milestones before preparing the release of Golo 3.2.0.
 
 ### Golo 3.2.0-M1 (2016/05/02)
 
-(TBA)
+* Upgraded to JCommander 1.55.
+* Upgraded to ASM 5.1.
+* A new `check` command has appeared: it applies all compilation checks to source files, which is useful for integrating with editors to provide integrated error reporting.
+* `_` is now allowed in floating numbers and negative exponent with scientific notation.
+* `BigInteger` and `BigDecimal` now have a literal notation with the `_B` suffix, as in `123_B` or `123.5_B`.
+* Operators have been extended to support `BigInteger` and `BigDecimal` types.
 
 ### Golo 3.2.0-M2 (2016/06/13)
 
