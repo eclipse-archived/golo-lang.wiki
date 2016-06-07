@@ -17,7 +17,8 @@ We expect 3 milestones before preparing the release of Golo 3.2.0.
 
 ### Golo 3.2.0-M2 (2016/06/13)
 
-(TBA)
+* Golodoc UX improvements.
+* Support for unicode escaped chars in strings and chars literals.
 
 ### Golo 3.2.0-M3 (2016/07/25)
 
