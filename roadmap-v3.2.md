@@ -4,7 +4,7 @@
 
 We adopt a 6 weeks fixed schedule between milestones.
 
-We expect 3 milestones before preparing the release of Golo 3.2.0.
+We expect 4 milestones before preparing the release of Golo 3.2.0.
 
 ### Golo 3.2.0-M1 (2016/05/02)
 
@@ -21,5 +21,10 @@ We expect 3 milestones before preparing the release of Golo 3.2.0.
 * Support for unicode escaped chars in strings and chars literals.
 
 ### Golo 3.2.0-M3 (2016/07/25)
+
+* OSGi metadata is now generated again (using the corresponding Gradle plugin).
+* New _shebang_ runtime support for running Golo as scripts.
+
+### Golo 3.2.0-M4 (2016/09/05)
 
 (TBA)
