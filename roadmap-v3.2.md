@@ -4,8 +4,6 @@
 
 We adopt a 6 weeks fixed schedule between milestones.
 
-We expect 4 milestones before preparing the release of Golo 3.2.0.
-
 ### Golo 3.2.0-M1 (2016/05/02)
 
 * Upgraded to JCommander 1.55.
@@ -26,5 +24,11 @@ We expect 4 milestones before preparing the release of Golo 3.2.0.
 * New _shebang_ runtime support for running Golo as scripts.
 
 ### Golo 3.2.0-M4 (2016/09/05)
+
+* Bug fix for destructuring assignments inside closures.
+* Switch to Gradle 3.0.
+* Upgrade to a more recent version of JCommander.
+
+### Golo 3.2.0-M5 (2016/10/17)
 
 (TBA)
