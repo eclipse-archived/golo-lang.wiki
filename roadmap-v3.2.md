@@ -29,6 +29,10 @@ We adopt a 6 weeks fixed schedule between milestones.
 * Switch to Gradle 3.0.
 * Upgrade to a more recent version of JCommander.
 
-### Golo 3.2.0-M5 (2016/10/17)
+### Golo 3.2.0-M5 (2016/10/24)
 
-(TBA)
+(delayed to a further week due to a busy agenda)
+
+* Anonymous calls refactorings on chained calls.
+* Upgraded to Gradle 3.1.
+* Bug: the compiler would hang on unassigned `var` declarations.
