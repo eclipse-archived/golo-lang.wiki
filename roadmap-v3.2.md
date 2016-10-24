@@ -36,3 +36,4 @@ We adopt a 6 weeks fixed schedule between milestones.
 * Anonymous calls refactorings on chained calls.
 * Upgraded to Gradle 3.1.
 * Bug: the compiler would hang on unassigned `var` declarations.
+* Support for Java primitive types references (e.g., `long.class`).
