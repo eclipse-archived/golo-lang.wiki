@@ -13,3 +13,7 @@ All tags are annotated, GnuPG-signed tags (`git tag -a -s (...)`).
 * Milestones are tagged `milestone/*`, e.g., `milestone/5.3.0-M3`.
 * Releases are tagged `release/*`, e.g., `release/5.3.0`.
 
+## How to release
+
+[How to release](howto-release), for project lead(s) and maintainer(s).
+
