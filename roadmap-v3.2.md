@@ -38,4 +38,4 @@ We adopt a 6 weeks fixed schedule between milestones.
 * Bug: the compiler would hang on unassigned `var` declarations.
 * Support for Java primitive types references (e.g., `long.class`).
 
-### Golo 3.2.0-M6 (2016/11/28)
+### Golo 3.2.0-M6 (delayed)
