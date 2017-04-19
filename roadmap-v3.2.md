@@ -38,7 +38,7 @@ We adopt a 6 weeks fixed schedule between milestones.
 * Bug: the compiler would hang on unassigned `var` declarations.
 * Support for Java primitive types references (e.g., `long.class`).
 
-### Golo 3.2.0-M6 (2017/04/19)
+### Golo 3.2.0-M6 (2017/04/20)
 
 * Multiple imports from the same statement, as in `import java.util.{Collections, Objects, stream.Collectors}`.
 * Relative imports from the current module, as in `import .bar.Baz`.
