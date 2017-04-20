@@ -15,5 +15,5 @@ All tags are annotated, GnuPG-signed tags (`git tag -a -s (...)`).
 
 ## How to release
 
-[How to release](howto-release), for project lead(s) and maintainer(s).
+[How to release](How-to-release), for project lead(s) and maintainer(s).
 
