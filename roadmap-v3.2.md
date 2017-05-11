@@ -56,3 +56,10 @@ We adopt a 6 weeks fixed schedule between milestones.
 * The JavaCC / JJTree generated code has now been moved to `src/main/generated`.
 * Golodoc now link to a HTML version of the corresponding source code elements.
 * Misc fixes.
+
+### Unreleased
+
+* Dynamic objects trees from JSON text
+* `golo-debug` script to run a golo script in a debugger (jdb)
+* Range object and conversion functions for `BigInteger` and `BigDecimal`
+* Add a new `str` predefined method to help concatenating strings
