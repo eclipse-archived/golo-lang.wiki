@@ -59,7 +59,8 @@ We adopt a 6 weeks fixed schedule between milestones.
 
 ### Unreleased
 
-* Dynamic objects trees from JSON text
-* `golo-debug` script to run a golo script in a debugger (jdb)
-* Range object and conversion functions for `BigInteger` and `BigDecimal`
-* Add a new `str` predefined method to help concatenating strings
+* Dynamic objects trees from JSON text.
+* `golo-debug` script to run a golo script in a debugger (jdb).
+* Range object and conversion functions for `BigInteger` and `BigDecimal`.
+* Add a new `str` predefined method to help concatenating strings.
+* The `golo new` command is improved, now having two different profiles, initializing the version control repository, and generating more file stubs.
