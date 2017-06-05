@@ -1,5 +1,12 @@
 Releasing Golo can be done through the following steps.
 
+## Making an Eclipse release
+
+From https://projects.eclipse.org/projects/technology.golo
+
+* Create a new release, set a date with at the very least 2 weeks of buffer, and fill all metadata
+* Generate an IP Log associated to that release
+
 ## Versions in the source code
 
 1. Update the versions in `build.gradle` and `golo-maven-plugin/pom.xml`.
