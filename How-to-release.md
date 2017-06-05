@@ -5,6 +5,7 @@ Releasing Golo can be done through the following steps.
 From https://projects.eclipse.org/projects/technology.golo
 
 * Create a new release, set a date with at the very least 2 weeks of buffer, and fill all metadata
+* Schedule a review
 * Generate an IP Log associated to that release
 
 ## Versions in the source code
