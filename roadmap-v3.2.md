@@ -2,8 +2,6 @@
 
 ## Milestones
 
-We adopt a 6 weeks fixed schedule between milestones.
-
 ### Golo 3.2.0-M1 (2016/05/02)
 
 * Upgraded to JCommander 1.55.
