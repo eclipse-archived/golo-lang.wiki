@@ -62,3 +62,4 @@
 * Range object and conversion functions for `BigInteger` and `BigDecimal`.
 * Add a new `str` predefined method to help concatenating strings.
 * The `golo new` command is improved, now having two different profiles, initializing the version control repository, and generating more file stubs.
+* Refactoring of the way the golodoc is generated (use the IR instead of the AST).
