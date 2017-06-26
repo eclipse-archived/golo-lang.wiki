@@ -55,7 +55,7 @@
 * Golodoc now link to a HTML version of the corresponding source code elements.
 * Misc fixes.
 
-### Final version
+### Final version (2017/06/26)
 
 * Dynamic objects trees from JSON text.
 * `golo-debug` script to run a golo script in a debugger (jdb).
