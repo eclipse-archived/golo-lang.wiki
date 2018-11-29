@@ -6,12 +6,9 @@ This is the wiki entry point for the [Eclipse Golo Technology project](https://p
 
 * [Roadmap for version 4.0](roadmap-v4.0)
 
-### In-development versions
-
-* [Roadmap for version 3.3](roadmap-v3.3)
-
 ### Released versions
 
+* [Roadmap for version 3.3](roadmap-v3.3)
 * [Roadmap for version 3.2](roadmap-v3.2)
 * [Roadmap for version 3.1](roadmap-v3.1)
 * [Roadmap for version 3.0](roadmap-v3.0)
